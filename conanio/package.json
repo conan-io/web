@@ -14,7 +14,7 @@
   "dependencies": {
     "@floating-ui/dom": "^1.7.6",
     "highlight.js": "^11.11.1",
-    "next": "16.4.1",
+    "next": "16.4.5",
     "react": "19.2.4",
     "react-dom": "19.2.4",
     "react-markdown": "^10.1.0",
@@ -27,12 +27,13 @@
     "@types/react-dom": "^19",
     "@vitest/coverage-v8": "^4.1.12",
     "eslint": "^9",
-    "eslint-config-next": "16.4.1",
+    "eslint-config-next": "16.4.5",
     "typescript": "^5",
     "vitest": "^4.1.12"
   },
   "resolutions": {
     "@babel/core": "^7.29.6",
+    "**/@typescript-eslint/typescript-estree/minimatch": "^11.0.8",
     "**/typescript-estree/minimatch/brace-expansion": "^5.0.12",
     "baseline-browser-mapping": "^2.11.20",
     "brace-expansion": "^1.1.21",
