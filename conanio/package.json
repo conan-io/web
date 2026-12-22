@@ -42,7 +42,7 @@
     "postcss": "^8.5.18",
     "sharp": "^0.35.5",
     "source-map-js": "^1.2.2",
-    "vite": "^8.1.6"
+    "vite": "~8.3.7"
   },
   "overrides": {
     "@babel/core": "^7.29.6",
@@ -50,6 +50,6 @@
     "browserslist": "^4.28.7",
     "js-yaml": "^4.3.2",
     "postcss": "^8.5.18",
-    "vite": "^8.1.6"
+    "vite": "~8.3.7"
   }
 }
